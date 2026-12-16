@@ -1,0 +1,10 @@
+*.o
+*.obj
+*.exe
+*.out
+*.app
+app
+build/
+.vs/
+.vscode/
+.idea/
