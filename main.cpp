@@ -5,6 +5,7 @@
 // === ПОДКЛЮЧЕНИЯ ===
 #include "sharunov.h"
 #include "zyranov.h"
+#include "guliev.h"
 // === КОНЕЦ ПОДКЛЮЧЕНИЙ ===
 using namespace std;
 
@@ -19,8 +20,11 @@ int main() {
                  cout << "1. Площадь равностороннего треугольника\n";
                  cout << "2. Периметр равностороннего треугольника\n";
                  cout << "3. Высота равностороннего треугольника\n";
-        cout << "7. Объём шара\n";
-        cout << "8. Площадь поверхности шара\n";
+		 cout << "4. Площадь ромба\n";
+		 cout << "5. Периметр ромба\n";
+		 cout << "6. Информация о ромбе\n";
+        	 cout << "7. Объём шара\n";
+        	 cout << "8. Площадь поверхности шара\n";
         // === КОНЕЦ МЕНЮ ===
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
@@ -55,6 +59,30 @@ case 1: {
                 cout << "Ошибка: сторона должна быть > 0\n";
             else
                 cout << "Высота = " << equilateralHeight(a) << endl;
+            break;
+        }
+        case 4: {
+            double d1, d2;
+            cout << "Введите диагонали ромба d1 и d2: ";
+            cin >> d1 >> d2;
+            if (d1 <= 0 || d2 <= 0)
+                cout << "Ошибка: диагонали должны быть > 0\n";
+            else
+                cout << "Площадь ромба = " << rhombusAreaDiag(d1, d2) << endl;
+            break;
+        }
+        case 5: {
+            double a;
+            cout << "Введите сторону ромба: ";
+            cin >> a;
+            if (a <= 0)
+                cout << "Ошибка: сторона должна быть > 0\n";
+            else
+                cout << "Периметр ромба = " << rhombusPerimeter(a) << endl;
+            break;
+        }
+        case 6: {
+            rhombusInfo();
             break;
         }				
         case 7: {
